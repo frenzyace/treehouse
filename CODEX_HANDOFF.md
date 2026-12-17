@@ -1,6 +1,19 @@
 # Treehouse · Codex handoff
 
-**December 17, 2026** · The starting point is [0c5d1a4](https://github.com/frenzyace/treehouse/commit/0c5d1a450fa45397b3abe35698294b336b6f5f5e) on `main`. The handoff branch contains the same [main.py](main.py) and this note.
+## Resume here
+
+**2026-12-17** · The public project currently contains an empty Python entry point.
+
+- **Source on GitHub** — `main` at [0c5d1a450](https://github.com/frenzyace/treehouse/commit/0c5d1a450fa45397b3abe35698294b336b6f5f5e).
+- **Local status** — IDE and system metadata remain outside the project.
+- **Evidence** — The empty entry point ran and exited without output. This documentation update did not change the app or rerun those checks.
+- **Next step** — Check for new project code and establish the first intended behavior if it is still empty.
+
+At the start of each session, read the latest version of this section on GitHub. Follow the source pointer above and check for newer work. The documentation branch can have a different code version. Before finishing, refresh this section on `codex/handoff` and verify the published update using [the session instructions](AGENTS.md). Retain the dated notes below as context.
+
+## December 17, 2026 baseline
+
+The starting point is [0c5d1a4](https://github.com/frenzyace/treehouse/commit/0c5d1a450fa45397b3abe35698294b336b6f5f5e) on `main`. The original handoff includes that [main.py](main.py).
 
 The entry point is empty. Running `python3 -B main.py` exited successfully and printed nothing. There is no application behavior or test suite to validate yet.
 
